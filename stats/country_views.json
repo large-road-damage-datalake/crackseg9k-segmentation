@@ -1,0 +1,1558 @@
+{
+  "version": 1,
+  "default_view": "all",
+  "view_order": [
+    "all",
+    "germany",
+    "united_states",
+    "china",
+    "netherlands",
+    "brazil"
+  ],
+  "views": {
+    "all": {
+      "id": "all",
+      "label": "All",
+      "split_names": [
+        "testing",
+        "training"
+      ],
+      "summary": {
+        "num_images": 9159,
+        "num_annotations": 29024,
+        "num_images_with_annotations": 7725,
+        "num_images_without_annotations": 1434,
+        "num_classes": 1,
+        "annotation_coverage": 0.843433,
+        "class_distribution": {
+          "crack": 29024
+        },
+        "resolutions": [
+          "400x400"
+        ],
+        "resolution_details": [
+          {
+            "resolution": "400x400",
+            "count": 9159
+          }
+        ]
+      },
+      "artifacts": {
+        "class_balance": {
+          "columns": [
+            "Class",
+            "Images",
+            "Objects",
+            "Count on image, average",
+            "Area on image, average (%)"
+          ],
+          "data": [
+            [
+              "crack",
+              7725,
+              29024,
+              3.7572,
+              4.203
+            ]
+          ],
+          "description": "Images column counts images containing at least one object of class.",
+          "options": {
+            "sort": {
+              "columnIndex": 2,
+              "order": "desc"
+            },
+            "pageSize": 100
+          }
+        },
+        "class_cooccurrence": {
+          "type": "matrix",
+          "labels": [
+            "crack"
+          ],
+          "data": [
+            [
+              7725
+            ]
+          ],
+          "title": "Co-occurrence Matrix",
+          "description": "Cell [i,j] is number of images that contain both classes i and j."
+        },
+        "class_sizes": {
+          "columns": [
+            "Class",
+            "Object count",
+            "Avg area (%)",
+            "Max area (%)",
+            "Min area (%)",
+            "Min height (px)",
+            "Min height (%)",
+            "Max height (px)",
+            "Max height (%)",
+            "Avg height (px)",
+            "Avg height (%)"
+          ],
+          "data": [
+            [
+              "crack",
+              29024,
+              1.1187,
+              30.7631,
+              0.0125,
+              1.0,
+              0.25,
+              400.0,
+              100.0,
+              79.6,
+              19.9011
+            ]
+          ],
+          "description": "Area and height are relative to image size where (%) columns are 0-100 scale."
+        },
+        "objects_distribution": {
+          "type": "heatmap",
+          "title": "Objects on images - distribution for every class",
+          "x_labels": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35",
+            "36",
+            "37",
+            "38",
+            "39",
+            "40",
+            "41",
+            "42",
+            "43",
+            "44",
+            "45",
+            "46",
+            "47",
+            "48",
+            "49",
+            "50",
+            "51",
+            "52",
+            "53",
+            "54",
+            "55",
+            "56",
+            "57",
+            "58",
+            "59",
+            "60",
+            "61",
+            "62",
+            "63",
+            "64",
+            "65",
+            "66",
+            "67",
+            "68",
+            "69",
+            "70",
+            "71",
+            "72",
+            "73",
+            "74",
+            "75",
+            "76",
+            "77",
+            "78",
+            "79",
+            "80",
+            "81",
+            "82",
+            "83",
+            "84",
+            "85"
+          ],
+          "y_labels": [
+            "crack"
+          ],
+          "z": [
+            [
+              1434,
+              2759,
+              1687,
+              977,
+              588,
+              401,
+              258,
+              175,
+              145,
+              126,
+              82,
+              75,
+              58,
+              52,
+              53,
+              31,
+              36,
+              34,
+              20,
+              23,
+              15,
+              11,
+              9,
+              12,
+              10,
+              11,
+              10,
+              5,
+              7,
+              3,
+              3,
+              4,
+              0,
+              2,
+              5,
+              7,
+              5,
+              1,
+              1,
+              0,
+              3,
+              1,
+              2,
+              2,
+              2,
+              1,
+              1,
+              1,
+              0,
+              2,
+              1,
+              0,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "description": "Value = number of images where class has exactly x objects."
+        },
+        "classes_per_image": {
+          "type": "histogram",
+          "title": "Distinct classes per image",
+          "series": [
+            {
+              "name": "classes",
+              "data": [
+                {
+                  "x": "0",
+                  "y": 1434
+                },
+                {
+                  "x": "1",
+                  "y": 7725
+                }
+              ]
+            }
+          ]
+        },
+        "classes_treemap": {
+          "type": "treemap",
+          "title": "Average area of class objects on image",
+          "series": [
+            {
+              "data": [
+                {
+                  "x": "crack",
+                  "y": 4.203
+                }
+              ]
+            }
+          ],
+          "value_unit": "%"
+        }
+      },
+      "samples_summary": {
+        "sample_count": 10,
+        "slider_pairs": 10,
+        "samples_dir": "visualizations/samples",
+        "samples_manifest": "visualizations/samples/samples_manifest.json",
+        "sample_annotations_dir": "visualizations/samples/annotations"
+      },
+      "spatial_heatmaps": {
+        "generated": true,
+        "dir": "visualizations/spatial_heatmaps",
+        "classes": [
+          {
+            "class": "crack",
+            "file": "visualizations/spatial_heatmaps/crack.png"
+          }
+        ]
+      }
+    },
+    "germany": {
+      "id": "germany",
+      "label": "Germany",
+      "split_names": [
+        "testing",
+        "training"
+      ],
+      "summary": {
+        "num_images": 3546,
+        "num_annotations": 18354,
+        "num_images_with_annotations": 3524,
+        "num_images_without_annotations": 22,
+        "num_classes": 1,
+        "annotation_coverage": 0.993796,
+        "class_distribution": {
+          "crack": 18354
+        },
+        "resolutions": [
+          "400x400"
+        ],
+        "resolution_details": [
+          {
+            "resolution": "400x400",
+            "count": 3546
+          }
+        ]
+      },
+      "artifacts": {
+        "class_balance": {
+          "columns": [
+            "Class",
+            "Images",
+            "Objects",
+            "Count on image, average",
+            "Area on image, average (%)"
+          ],
+          "data": [
+            [
+              "crack",
+              3524,
+              18354,
+              5.2083,
+              2.7463
+            ]
+          ],
+          "description": "Images column counts images containing at least one object of class.",
+          "options": {
+            "sort": {
+              "columnIndex": 2,
+              "order": "desc"
+            },
+            "pageSize": 100
+          }
+        },
+        "class_cooccurrence": {
+          "type": "matrix",
+          "labels": [
+            "crack"
+          ],
+          "data": [
+            [
+              3524
+            ]
+          ],
+          "title": "Co-occurrence Matrix",
+          "description": "Cell [i,j] is number of images that contain both classes i and j."
+        },
+        "class_sizes": {
+          "columns": [
+            "Class",
+            "Object count",
+            "Avg area (%)",
+            "Max area (%)",
+            "Min area (%)",
+            "Min height (px)",
+            "Min height (%)",
+            "Max height (px)",
+            "Max height (%)",
+            "Avg height (px)",
+            "Avg height (%)"
+          ],
+          "data": [
+            [
+              "crack",
+              18354,
+              0.5273,
+              11.9106,
+              0.0125,
+              2.0,
+              0.5,
+              400.0,
+              100.0,
+              66.33,
+              16.5825
+            ]
+          ],
+          "description": "Area and height are relative to image size where (%) columns are 0-100 scale."
+        },
+        "objects_distribution": {
+          "type": "heatmap",
+          "title": "Objects on images - distribution for every class",
+          "x_labels": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35",
+            "36",
+            "37",
+            "38",
+            "39",
+            "40",
+            "41",
+            "42",
+            "43",
+            "44",
+            "45",
+            "46",
+            "47",
+            "48",
+            "49",
+            "50",
+            "51",
+            "52",
+            "53",
+            "54",
+            "55",
+            "56",
+            "57",
+            "58",
+            "59",
+            "60",
+            "61",
+            "62",
+            "63",
+            "64",
+            "65",
+            "66",
+            "67",
+            "68",
+            "69",
+            "70",
+            "71",
+            "72",
+            "73",
+            "74",
+            "75",
+            "76",
+            "77",
+            "78",
+            "79",
+            "80",
+            "81",
+            "82",
+            "83",
+            "84",
+            "85"
+          ],
+          "y_labels": [
+            "crack"
+          ],
+          "z": [
+            [
+              22,
+              704,
+              709,
+              528,
+              354,
+              272,
+              199,
+              117,
+              103,
+              94,
+              55,
+              48,
+              35,
+              38,
+              38,
+              20,
+              22,
+              27,
+              15,
+              16,
+              12,
+              10,
+              9,
+              8,
+              9,
+              9,
+              10,
+              4,
+              6,
+              3,
+              3,
+              4,
+              0,
+              2,
+              5,
+              6,
+              5,
+              1,
+              1,
+              0,
+              3,
+              1,
+              2,
+              2,
+              1,
+              1,
+              1,
+              1,
+              0,
+              2,
+              1,
+              0,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "description": "Value = number of images where class has exactly x objects."
+        },
+        "classes_per_image": {
+          "type": "histogram",
+          "title": "Distinct classes per image",
+          "series": [
+            {
+              "name": "classes",
+              "data": [
+                {
+                  "x": "0",
+                  "y": 22
+                },
+                {
+                  "x": "1",
+                  "y": 3524
+                }
+              ]
+            }
+          ]
+        },
+        "classes_treemap": {
+          "type": "treemap",
+          "title": "Average area of class objects on image",
+          "series": [
+            {
+              "data": [
+                {
+                  "x": "crack",
+                  "y": 2.7463
+                }
+              ]
+            }
+          ],
+          "value_unit": "%"
+        }
+      },
+      "samples_summary": {
+        "sample_count": 10,
+        "slider_pairs": 10,
+        "samples_dir": "visualizations/country_views/germany/samples",
+        "samples_manifest": "visualizations/country_views/germany/samples/samples_manifest.json",
+        "sample_annotations_dir": "visualizations/country_views/germany/samples/annotations"
+      },
+      "spatial_heatmaps": {
+        "generated": true,
+        "dir": "visualizations/country_views/germany/spatial_heatmaps",
+        "classes": [
+          {
+            "class": "crack",
+            "file": "visualizations/country_views/germany/spatial_heatmaps/crack.png"
+          }
+        ]
+      }
+    },
+    "united_states": {
+      "id": "united_states",
+      "label": "United States",
+      "split_names": [
+        "testing",
+        "training"
+      ],
+      "summary": {
+        "num_images": 3126,
+        "num_annotations": 6117,
+        "num_images_with_annotations": 3126,
+        "num_images_without_annotations": 0,
+        "num_classes": 1,
+        "annotation_coverage": 1.0,
+        "class_distribution": {
+          "crack": 6117
+        },
+        "resolutions": [
+          "400x400"
+        ],
+        "resolution_details": [
+          {
+            "resolution": "400x400",
+            "count": 3126
+          }
+        ]
+      },
+      "artifacts": {
+        "class_balance": {
+          "columns": [
+            "Class",
+            "Images",
+            "Objects",
+            "Count on image, average",
+            "Area on image, average (%)"
+          ],
+          "data": [
+            [
+              "crack",
+              3126,
+              6117,
+              1.9568,
+              6.2043
+            ]
+          ],
+          "description": "Images column counts images containing at least one object of class.",
+          "options": {
+            "sort": {
+              "columnIndex": 2,
+              "order": "desc"
+            },
+            "pageSize": 100
+          }
+        },
+        "class_cooccurrence": {
+          "type": "matrix",
+          "labels": [
+            "crack"
+          ],
+          "data": [
+            [
+              3126
+            ]
+          ],
+          "title": "Co-occurrence Matrix",
+          "description": "Cell [i,j] is number of images that contain both classes i and j."
+        },
+        "class_sizes": {
+          "columns": [
+            "Class",
+            "Object count",
+            "Avg area (%)",
+            "Max area (%)",
+            "Min area (%)",
+            "Min height (px)",
+            "Min height (%)",
+            "Max height (px)",
+            "Max height (%)",
+            "Avg height (px)",
+            "Avg height (%)"
+          ],
+          "data": [
+            [
+              "crack",
+              6117,
+              3.1706,
+              30.7631,
+              0.0125,
+              1.0,
+              0.25,
+              400.0,
+              100.0,
+              131.52,
+              32.8797
+            ]
+          ],
+          "description": "Area and height are relative to image size where (%) columns are 0-100 scale."
+        },
+        "objects_distribution": {
+          "type": "heatmap",
+          "title": "Objects on images - distribution for every class",
+          "x_labels": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28"
+          ],
+          "y_labels": [
+            "crack"
+          ],
+          "z": [
+            [
+              0,
+              1694,
+              761,
+              330,
+              153,
+              85,
+              36,
+              24,
+              10,
+              10,
+              4,
+              7,
+              1,
+              0,
+              4,
+              1,
+              3,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "description": "Value = number of images where class has exactly x objects."
+        },
+        "classes_per_image": {
+          "type": "histogram",
+          "title": "Distinct classes per image",
+          "series": [
+            {
+              "name": "classes",
+              "data": [
+                {
+                  "x": "0",
+                  "y": 0
+                },
+                {
+                  "x": "1",
+                  "y": 3126
+                }
+              ]
+            }
+          ]
+        },
+        "classes_treemap": {
+          "type": "treemap",
+          "title": "Average area of class objects on image",
+          "series": [
+            {
+              "data": [
+                {
+                  "x": "crack",
+                  "y": 6.2043
+                }
+              ]
+            }
+          ],
+          "value_unit": "%"
+        }
+      },
+      "samples_summary": {
+        "sample_count": 10,
+        "slider_pairs": 10,
+        "samples_dir": "visualizations/country_views/united_states/samples",
+        "samples_manifest": "visualizations/country_views/united_states/samples/samples_manifest.json",
+        "sample_annotations_dir": "visualizations/country_views/united_states/samples/annotations"
+      },
+      "spatial_heatmaps": {
+        "generated": true,
+        "dir": "visualizations/country_views/united_states/spatial_heatmaps",
+        "classes": [
+          {
+            "class": "crack",
+            "file": "visualizations/country_views/united_states/spatial_heatmaps/crack.png"
+          }
+        ]
+      }
+    },
+    "china": {
+      "id": "china",
+      "label": "China",
+      "split_names": [
+        "testing",
+        "training"
+      ],
+      "summary": {
+        "num_images": 736,
+        "num_annotations": 3732,
+        "num_images_with_annotations": 735,
+        "num_images_without_annotations": 1,
+        "num_classes": 1,
+        "annotation_coverage": 0.998641,
+        "class_distribution": {
+          "crack": 3732
+        },
+        "resolutions": [
+          "400x400"
+        ],
+        "resolution_details": [
+          {
+            "resolution": "400x400",
+            "count": 736
+          }
+        ]
+      },
+      "artifacts": {
+        "class_balance": {
+          "columns": [
+            "Class",
+            "Images",
+            "Objects",
+            "Count on image, average",
+            "Area on image, average (%)"
+          ],
+          "data": [
+            [
+              "crack",
+              735,
+              3732,
+              5.0776,
+              2.6848
+            ]
+          ],
+          "description": "Images column counts images containing at least one object of class.",
+          "options": {
+            "sort": {
+              "columnIndex": 2,
+              "order": "desc"
+            },
+            "pageSize": 100
+          }
+        },
+        "class_cooccurrence": {
+          "type": "matrix",
+          "labels": [
+            "crack"
+          ],
+          "data": [
+            [
+              735
+            ]
+          ],
+          "title": "Co-occurrence Matrix",
+          "description": "Cell [i,j] is number of images that contain both classes i and j."
+        },
+        "class_sizes": {
+          "columns": [
+            "Class",
+            "Object count",
+            "Avg area (%)",
+            "Max area (%)",
+            "Min area (%)",
+            "Min height (px)",
+            "Min height (%)",
+            "Max height (px)",
+            "Max height (%)",
+            "Avg height (px)",
+            "Avg height (%)"
+          ],
+          "data": [
+            [
+              "crack",
+              3732,
+              0.5288,
+              19.04,
+              0.0125,
+              2.0,
+              0.5,
+              400.0,
+              100.0,
+              50.86,
+              12.714
+            ]
+          ],
+          "description": "Area and height are relative to image size where (%) columns are 0-100 scale."
+        },
+        "objects_distribution": {
+          "type": "heatmap",
+          "title": "Objects on images - distribution for every class",
+          "x_labels": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35",
+            "36",
+            "37",
+            "38",
+            "39",
+            "40",
+            "41",
+            "42",
+            "43",
+            "44"
+          ],
+          "y_labels": [
+            "crack"
+          ],
+          "z": [
+            [
+              1,
+              223,
+              121,
+              71,
+              56,
+              33,
+              14,
+              30,
+              30,
+              20,
+              23,
+              19,
+              21,
+              14,
+              11,
+              10,
+              10,
+              6,
+              5,
+              7,
+              2,
+              0,
+              0,
+              3,
+              1,
+              2,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "description": "Value = number of images where class has exactly x objects."
+        },
+        "classes_per_image": {
+          "type": "histogram",
+          "title": "Distinct classes per image",
+          "series": [
+            {
+              "name": "classes",
+              "data": [
+                {
+                  "x": "0",
+                  "y": 1
+                },
+                {
+                  "x": "1",
+                  "y": 735
+                }
+              ]
+            }
+          ]
+        },
+        "classes_treemap": {
+          "type": "treemap",
+          "title": "Average area of class objects on image",
+          "series": [
+            {
+              "data": [
+                {
+                  "x": "crack",
+                  "y": 2.6848
+                }
+              ]
+            }
+          ],
+          "value_unit": "%"
+        }
+      },
+      "samples_summary": {
+        "sample_count": 10,
+        "slider_pairs": 10,
+        "samples_dir": "visualizations/country_views/china/samples",
+        "samples_manifest": "visualizations/country_views/china/samples/samples_manifest.json",
+        "sample_annotations_dir": "visualizations/country_views/china/samples/annotations"
+      },
+      "spatial_heatmaps": {
+        "generated": true,
+        "dir": "visualizations/country_views/china/spatial_heatmaps",
+        "classes": [
+          {
+            "class": "crack",
+            "file": "visualizations/country_views/china/spatial_heatmaps/crack.png"
+          }
+        ]
+      }
+    },
+    "netherlands": {
+      "id": "netherlands",
+      "label": "Netherlands",
+      "split_names": [
+        "testing",
+        "training"
+      ],
+      "summary": {
+        "num_images": 240,
+        "num_annotations": 493,
+        "num_images_with_annotations": 240,
+        "num_images_without_annotations": 0,
+        "num_classes": 1,
+        "annotation_coverage": 1.0,
+        "class_distribution": {
+          "crack": 493
+        },
+        "resolutions": [
+          "400x400"
+        ],
+        "resolution_details": [
+          {
+            "resolution": "400x400",
+            "count": 240
+          }
+        ]
+      },
+      "artifacts": {
+        "class_balance": {
+          "columns": [
+            "Class",
+            "Images",
+            "Objects",
+            "Count on image, average",
+            "Area on image, average (%)"
+          ],
+          "data": [
+            [
+              "crack",
+              240,
+              493,
+              2.0542,
+              4.5699
+            ]
+          ],
+          "description": "Images column counts images containing at least one object of class.",
+          "options": {
+            "sort": {
+              "columnIndex": 2,
+              "order": "desc"
+            },
+            "pageSize": 100
+          }
+        },
+        "class_cooccurrence": {
+          "type": "matrix",
+          "labels": [
+            "crack"
+          ],
+          "data": [
+            [
+              240
+            ]
+          ],
+          "title": "Co-occurrence Matrix",
+          "description": "Cell [i,j] is number of images that contain both classes i and j."
+        },
+        "class_sizes": {
+          "columns": [
+            "Class",
+            "Object count",
+            "Avg area (%)",
+            "Max area (%)",
+            "Min area (%)",
+            "Min height (px)",
+            "Min height (%)",
+            "Max height (px)",
+            "Max height (%)",
+            "Avg height (px)",
+            "Avg height (%)"
+          ],
+          "data": [
+            [
+              "crack",
+              493,
+              2.2247,
+              21.8975,
+              0.0125,
+              2.0,
+              0.5,
+              400.0,
+              100.0,
+              134.05,
+              33.5122
+            ]
+          ],
+          "description": "Area and height are relative to image size where (%) columns are 0-100 scale."
+        },
+        "objects_distribution": {
+          "type": "heatmap",
+          "title": "Objects on images - distribution for every class",
+          "x_labels": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "y_labels": [
+            "crack"
+          ],
+          "z": [
+            [
+              0,
+              109,
+              67,
+              34,
+              17,
+              4,
+              5,
+              3,
+              0,
+              1
+            ]
+          ],
+          "description": "Value = number of images where class has exactly x objects."
+        },
+        "classes_per_image": {
+          "type": "histogram",
+          "title": "Distinct classes per image",
+          "series": [
+            {
+              "name": "classes",
+              "data": [
+                {
+                  "x": "0",
+                  "y": 0
+                },
+                {
+                  "x": "1",
+                  "y": 240
+                }
+              ]
+            }
+          ]
+        },
+        "classes_treemap": {
+          "type": "treemap",
+          "title": "Average area of class objects on image",
+          "series": [
+            {
+              "data": [
+                {
+                  "x": "crack",
+                  "y": 4.5699
+                }
+              ]
+            }
+          ],
+          "value_unit": "%"
+        }
+      },
+      "samples_summary": {
+        "sample_count": 10,
+        "slider_pairs": 10,
+        "samples_dir": "visualizations/country_views/netherlands/samples",
+        "samples_manifest": "visualizations/country_views/netherlands/samples/samples_manifest.json",
+        "sample_annotations_dir": "visualizations/country_views/netherlands/samples/annotations"
+      },
+      "spatial_heatmaps": {
+        "generated": true,
+        "dir": "visualizations/country_views/netherlands/spatial_heatmaps",
+        "classes": [
+          {
+            "class": "crack",
+            "file": "visualizations/country_views/netherlands/spatial_heatmaps/crack.png"
+          }
+        ]
+      }
+    },
+    "brazil": {
+      "id": "brazil",
+      "label": "Brazil",
+      "split_names": [
+        "testing",
+        "training"
+      ],
+      "summary": {
+        "num_images": 100,
+        "num_annotations": 328,
+        "num_images_with_annotations": 100,
+        "num_images_without_annotations": 0,
+        "num_classes": 1,
+        "annotation_coverage": 1.0,
+        "class_distribution": {
+          "crack": 328
+        },
+        "resolutions": [
+          "400x400"
+        ],
+        "resolution_details": [
+          {
+            "resolution": "400x400",
+            "count": 100
+          }
+        ]
+      },
+      "artifacts": {
+        "class_balance": {
+          "columns": [
+            "Class",
+            "Images",
+            "Objects",
+            "Count on image, average",
+            "Area on image, average (%)"
+          ],
+          "data": [
+            [
+              "crack",
+              100,
+              328,
+              3.28,
+              3.2546
+            ]
+          ],
+          "description": "Images column counts images containing at least one object of class.",
+          "options": {
+            "sort": {
+              "columnIndex": 2,
+              "order": "desc"
+            },
+            "pageSize": 100
+          }
+        },
+        "class_cooccurrence": {
+          "type": "matrix",
+          "labels": [
+            "crack"
+          ],
+          "data": [
+            [
+              100
+            ]
+          ],
+          "title": "Co-occurrence Matrix",
+          "description": "Cell [i,j] is number of images that contain both classes i and j."
+        },
+        "class_sizes": {
+          "columns": [
+            "Class",
+            "Object count",
+            "Avg area (%)",
+            "Max area (%)",
+            "Min area (%)",
+            "Min height (px)",
+            "Min height (%)",
+            "Max height (px)",
+            "Max height (%)",
+            "Avg height (px)",
+            "Avg height (%)"
+          ],
+          "data": [
+            [
+              "crack",
+              328,
+              0.9923,
+              9.075,
+              0.0287,
+              7.0,
+              1.75,
+              400.0,
+              100.0,
+              99.49,
+              24.8727
+            ]
+          ],
+          "description": "Area and height are relative to image size where (%) columns are 0-100 scale."
+        },
+        "objects_distribution": {
+          "type": "heatmap",
+          "title": "Objects on images - distribution for every class",
+          "x_labels": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20"
+          ],
+          "y_labels": [
+            "crack"
+          ],
+          "z": [
+            [
+              0,
+              29,
+              29,
+              14,
+              8,
+              7,
+              4,
+              1,
+              2,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              1
+            ]
+          ],
+          "description": "Value = number of images where class has exactly x objects."
+        },
+        "classes_per_image": {
+          "type": "histogram",
+          "title": "Distinct classes per image",
+          "series": [
+            {
+              "name": "classes",
+              "data": [
+                {
+                  "x": "0",
+                  "y": 0
+                },
+                {
+                  "x": "1",
+                  "y": 100
+                }
+              ]
+            }
+          ]
+        },
+        "classes_treemap": {
+          "type": "treemap",
+          "title": "Average area of class objects on image",
+          "series": [
+            {
+              "data": [
+                {
+                  "x": "crack",
+                  "y": 3.2546
+                }
+              ]
+            }
+          ],
+          "value_unit": "%"
+        }
+      },
+      "samples_summary": {
+        "sample_count": 10,
+        "slider_pairs": 10,
+        "samples_dir": "visualizations/country_views/brazil/samples",
+        "samples_manifest": "visualizations/country_views/brazil/samples/samples_manifest.json",
+        "sample_annotations_dir": "visualizations/country_views/brazil/samples/annotations"
+      },
+      "spatial_heatmaps": {
+        "generated": true,
+        "dir": "visualizations/country_views/brazil/spatial_heatmaps",
+        "classes": [
+          {
+            "class": "crack",
+            "file": "visualizations/country_views/brazil/spatial_heatmaps/crack.png"
+          }
+        ]
+      }
+    }
+  }
+}

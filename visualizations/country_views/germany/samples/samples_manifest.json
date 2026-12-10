@@ -1,0 +1,256 @@
+{
+  "samples": [
+    {
+      "file": "sample_01_c1_crack.png",
+      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\Rissbilder_for_Florian_9S6A2785_0_0_3840_5760.png",
+      "classes": [
+        "crack"
+      ],
+      "num_classes": 1,
+      "objects": 85,
+      "image_size": {
+        "width": 400,
+        "height": 400
+      },
+      "resized_from": {
+        "width": 400,
+        "height": 400
+      },
+      "annotation_mode": "mask",
+      "annotation_format": "polygon",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_01_c1_crack_annotation.polygons.json",
+      "class_map": {
+        "255": "crack"
+      },
+      "slider_ready": true
+    },
+    {
+      "file": "sample_02_c1_crack.png",
+      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/test/images\\GAPS384_train_0682_541_1.png",
+      "classes": [
+        "crack"
+      ],
+      "num_classes": 1,
+      "objects": 11,
+      "image_size": {
+        "width": 400,
+        "height": 400
+      },
+      "resized_from": {
+        "width": 400,
+        "height": 400
+      },
+      "annotation_mode": "mask",
+      "annotation_format": "polygon",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_02_c1_crack_annotation.polygons.json",
+      "class_map": {
+        "255": "crack"
+      },
+      "slider_ready": true
+    },
+    {
+      "file": "sample_03_c1_crack.png",
+      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/test/images\\Rissbilder_for_Florian_9S6A2783_510_849_2889_2880.png",
+      "classes": [
+        "crack"
+      ],
+      "num_classes": 1,
+      "objects": 4,
+      "image_size": {
+        "width": 400,
+        "height": 400
+      },
+      "resized_from": {
+        "width": 400,
+        "height": 400
+      },
+      "annotation_mode": "mask",
+      "annotation_format": "polygon",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_03_c1_crack_annotation.polygons.json",
+      "class_map": {
+        "255": "crack"
+      },
+      "slider_ready": true
+    },
+    {
+      "file": "sample_04_c1_crack.png",
+      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\Rissbilder_for_Florian_9S6A2896_51_215_3690_4321.png",
+      "classes": [
+        "crack"
+      ],
+      "num_classes": 1,
+      "objects": 16,
+      "image_size": {
+        "width": 400,
+        "height": 400
+      },
+      "resized_from": {
+        "width": 400,
+        "height": 400
+      },
+      "annotation_mode": "mask",
+      "annotation_format": "polygon",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_04_c1_crack_annotation.polygons.json",
+      "class_map": {
+        "255": "crack"
+      },
+      "slider_ready": true
+    },
+    {
+      "file": "sample_05_c1_crack.png",
+      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\Volker_DSC01633_32_201_1139_1440.png",
+      "classes": [
+        "crack"
+      ],
+      "num_classes": 1,
+      "objects": 3,
+      "image_size": {
+        "width": 400,
+        "height": 400
+      },
+      "resized_from": {
+        "width": 400,
+        "height": 400
+      },
+      "annotation_mode": "mask",
+      "annotation_format": "polygon",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_05_c1_crack_annotation.polygons.json",
+      "class_map": {
+        "255": "crack"
+      },
+      "slider_ready": true
+    },
+    {
+      "file": "sample_06_c1_crack.png",
+      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\Rissbilder_for_Florian_9S6A2782_207_669_3338_3601.png",
+      "classes": [
+        "crack"
+      ],
+      "num_classes": 1,
+      "objects": 11,
+      "image_size": {
+        "width": 400,
+        "height": 400
+      },
+      "resized_from": {
+        "width": 400,
+        "height": 400
+      },
+      "annotation_mode": "mask",
+      "annotation_format": "polygon",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_06_c1_crack_annotation.polygons.json",
+      "class_map": {
+        "255": "crack"
+      },
+      "slider_ready": true
+    },
+    {
+      "file": "sample_07_c1_crack.png",
+      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\Rissbilder_for_Florian_9S6A3102_88_595_2539_2159.png",
+      "classes": [
+        "crack"
+      ],
+      "num_classes": 1,
+      "objects": 3,
+      "image_size": {
+        "width": 400,
+        "height": 400
+      },
+      "resized_from": {
+        "width": 400,
+        "height": 400
+      },
+      "annotation_mode": "mask",
+      "annotation_format": "polygon",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_07_c1_crack_annotation.polygons.json",
+      "class_map": {
+        "255": "crack"
+      },
+      "slider_ready": true
+    },
+    {
+      "file": "sample_08_c1_crack.png",
+      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\GAPS384_train_0685_541_641.png",
+      "classes": [
+        "crack"
+      ],
+      "num_classes": 1,
+      "objects": 13,
+      "image_size": {
+        "width": 400,
+        "height": 400
+      },
+      "resized_from": {
+        "width": 400,
+        "height": 400
+      },
+      "annotation_mode": "mask",
+      "annotation_format": "polygon",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_08_c1_crack_annotation.polygons.json",
+      "class_map": {
+        "255": "crack"
+      },
+      "slider_ready": true
+    },
+    {
+      "file": "sample_09_c1_crack.png",
+      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\Rissbilder_for_Florian_9S6A2826_7_703_3635_4843.png",
+      "classes": [
+        "crack"
+      ],
+      "num_classes": 1,
+      "objects": 1,
+      "image_size": {
+        "width": 400,
+        "height": 400
+      },
+      "resized_from": {
+        "width": 400,
+        "height": 400
+      },
+      "annotation_mode": "mask",
+      "annotation_format": "polygon",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_09_c1_crack_annotation.polygons.json",
+      "class_map": {
+        "255": "crack"
+      },
+      "slider_ready": true
+    },
+    {
+      "file": "sample_10_c1_crack.png",
+      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\Volker_DSC01684_657_505_1081_1040.png",
+      "classes": [
+        "crack"
+      ],
+      "num_classes": 1,
+      "objects": 1,
+      "image_size": {
+        "width": 400,
+        "height": 400
+      },
+      "resized_from": {
+        "width": 400,
+        "height": 400
+      },
+      "annotation_mode": "mask",
+      "annotation_format": "polygon",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_10_c1_crack_annotation.polygons.json",
+      "class_map": {
+        "255": "crack"
+      },
+      "slider_ready": true
+    }
+  ],
+  "count": 10,
+  "slider_pairs": 10
+}

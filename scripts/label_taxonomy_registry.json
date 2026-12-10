@@ -1,0 +1,1447 @@
+{
+  "version": "road_damage_v2.2",
+  "compatibility": {
+    "legacy_key": "canonical_classes",
+    "legacy_role_field": "role",
+    "legacy_behavior": "role is preserved for v1 consumers; semantic_role and training_role add orthogonal v2 semantics"
+  },
+  "normalization_pipeline": [
+    "deterministic_normalization",
+    "alias_lookup",
+    "dataset_codebook_lookup",
+    "controlled_fallback"
+  ],
+  "mapping_policy": {
+    "unknown_to_background_allowed": false,
+    "code_labels_global_inference_allowed": false,
+    "require_dataset_scoped_codebooks": true,
+    "preserve_raw_source_labels": true
+  },
+  "mapping_quality_levels": [
+    "exact",
+    "normalized",
+    "inferred",
+    "codebook",
+    "lossy"
+  ],
+  "canonical_classes": [
+    {
+      "canonical_name": "crack",
+      "display_name": "Crack",
+      "description": "Linear fracture in the pavement surface. Used when the source does not distinguish crack types.",
+      "parent_canonical_name": null,
+      "hierarchy_level": 1,
+      "is_leaf": false,
+      "damage_family": "crack",
+      "damage_subtype": "generic",
+      "role": "damage_target",
+      "semantic_role": "damage",
+      "training_role": "target",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "attributes_schema": {
+        "location_qualifier": [
+          "lane",
+          "shoulder"
+        ],
+        "severity": [
+          "minor",
+          "moderate",
+          "severe"
+        ]
+      },
+      "status": "stable",
+      "aliases": [
+        "crack",
+        "cracked",
+        "line"
+      ]
+    },
+    {
+      "canonical_name": "crack.alligator",
+      "display_name": "Alligator Crack",
+      "description": "Interconnected cracks forming small polygonal pieces like alligator skin, usually from fatigue under repeated wheel loads.",
+      "parent_canonical_name": "crack",
+      "hierarchy_level": 2,
+      "is_leaf": true,
+      "damage_family": "crack",
+      "damage_subtype": "alligator",
+      "role": "damage_target",
+      "semantic_role": "damage",
+      "training_role": "target",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "stable",
+      "aliases": [
+        "alligator",
+        "Alligator crack",
+        "Aligator Crack"
+      ]
+    },
+    {
+      "canonical_name": "crack.longitudinal",
+      "display_name": "Longitudinal Crack",
+      "description": "Crack running roughly parallel to the road centreline.",
+      "parent_canonical_name": "crack",
+      "hierarchy_level": 2,
+      "is_leaf": true,
+      "damage_family": "crack",
+      "damage_subtype": "longitudinal",
+      "role": "damage_target",
+      "semantic_role": "damage",
+      "training_role": "target",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "attributes_schema": {
+        "location_qualifier": [
+          "lane",
+          "shoulder"
+        ]
+      },
+      "status": "stable",
+      "aliases": [
+        "longitudinal",
+        "Longitudinal crack",
+        "Lane Longitudinal Crack"
+      ]
+    },
+    {
+      "canonical_name": "crack.transverse",
+      "display_name": "Transverse Crack",
+      "description": "Crack running roughly perpendicular to the road centreline.",
+      "parent_canonical_name": "crack",
+      "hierarchy_level": 2,
+      "is_leaf": true,
+      "damage_family": "crack",
+      "damage_subtype": "transverse",
+      "role": "damage_target",
+      "semantic_role": "damage",
+      "training_role": "target",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "stable",
+      "aliases": [
+        "transverse",
+        "Transverse crack",
+        "Transvers Crack"
+      ]
+    },
+    {
+      "canonical_name": "crack.diagonal",
+      "display_name": "Diagonal Crack",
+      "description": "Crack running obliquely to the road centreline.",
+      "parent_canonical_name": "crack",
+      "hierarchy_level": 2,
+      "is_leaf": true,
+      "damage_family": "crack",
+      "damage_subtype": "diagonal",
+      "role": "damage_target",
+      "semantic_role": "damage",
+      "training_role": "target",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "stable",
+      "aliases": [
+        "Oblique crack",
+        "diagonal crack"
+      ]
+    },
+    {
+      "canonical_name": "crack.block",
+      "display_name": "Block Crack",
+      "description": "Interconnected cracks dividing the pavement into roughly rectangular blocks, typically from shrinkage rather than traffic.",
+      "parent_canonical_name": "crack",
+      "hierarchy_level": 2,
+      "is_leaf": true,
+      "damage_family": "crack",
+      "damage_subtype": "block",
+      "role": "damage_target",
+      "semantic_role": "damage",
+      "training_role": "target",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "stable",
+      "aliases": [
+        "Block crack",
+        "block"
+      ]
+    },
+    {
+      "canonical_name": "crack.reflective",
+      "display_name": "Reflective Crack",
+      "description": "Crack in an overlay that mirrors a joint or crack in the pavement layer beneath.",
+      "parent_canonical_name": "crack",
+      "hierarchy_level": 2,
+      "is_leaf": true,
+      "damage_family": "crack",
+      "damage_subtype": "reflective",
+      "role": "damage_target",
+      "semantic_role": "damage",
+      "training_role": "target",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "stable",
+      "aliases": [
+        "Reflective Crack"
+      ]
+    },
+    {
+      "canonical_name": "crack.sealed",
+      "display_name": "Sealed Crack",
+      "description": "Crack that has been filled or sealed as a maintenance treatment. Treated as repair context rather than open damage. Used when the source does not give the crack type.",
+      "parent_canonical_name": "crack",
+      "hierarchy_level": 2,
+      "is_leaf": false,
+      "damage_family": "crack_sealing",
+      "damage_subtype": "sealed",
+      "role": "repair",
+      "semantic_role": "repair",
+      "training_role": "context",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "resolved_attributes": {
+        "treatment_state": "sealed"
+      },
+      "status": "stable",
+      "aliases": [
+        "sealed",
+        "sealed_crack",
+        "patched crack",
+        "clay-patched crack"
+      ]
+    },
+    {
+      "canonical_name": "crack.sealed.longitudinal",
+      "display_name": "Sealed Longitudinal Crack",
+      "description": "Sealed crack running roughly parallel to the road centreline.",
+      "parent_canonical_name": "crack.sealed",
+      "hierarchy_level": 3,
+      "is_leaf": true,
+      "damage_family": "crack_sealing",
+      "damage_subtype": "sealed_longitudinal",
+      "role": "repair",
+      "semantic_role": "repair",
+      "training_role": "context",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "resolved_attributes": {
+        "treatment_state": "sealed"
+      },
+      "status": "provisional",
+      "aliases": [
+        "Sealed Longitudinal Crack"
+      ]
+    },
+    {
+      "canonical_name": "crack.sealed.transverse",
+      "display_name": "Sealed Transverse Crack",
+      "description": "Sealed crack running roughly perpendicular to the road centreline.",
+      "parent_canonical_name": "crack.sealed",
+      "hierarchy_level": 3,
+      "is_leaf": true,
+      "damage_family": "crack_sealing",
+      "damage_subtype": "sealed_transverse",
+      "role": "repair",
+      "semantic_role": "repair",
+      "training_role": "context",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "resolved_attributes": {
+        "treatment_state": "sealed"
+      },
+      "status": "provisional",
+      "aliases": [
+        "Sealed Transverse Crack",
+        "Sealed Transvers Cracks"
+      ]
+    },
+    {
+      "canonical_name": "crack.sealed.block",
+      "display_name": "Sealed Block Crack",
+      "description": "Sealed cracks dividing the pavement into roughly rectangular blocks.",
+      "parent_canonical_name": "crack.sealed",
+      "hierarchy_level": 3,
+      "is_leaf": true,
+      "damage_family": "crack_sealing",
+      "damage_subtype": "sealed_block",
+      "role": "repair",
+      "semantic_role": "repair",
+      "training_role": "context",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "resolved_attributes": {
+        "treatment_state": "sealed"
+      },
+      "status": "provisional",
+      "aliases": [
+        "Sealed Block Crack"
+      ]
+    },
+    {
+      "canonical_name": "crack.sealed.reflective",
+      "display_name": "Sealed Reflective Crack",
+      "description": "Sealed crack in an overlay that mirrors a joint or crack beneath.",
+      "parent_canonical_name": "crack.sealed",
+      "hierarchy_level": 3,
+      "is_leaf": true,
+      "damage_family": "crack_sealing",
+      "damage_subtype": "sealed_reflective",
+      "role": "repair",
+      "semantic_role": "repair",
+      "training_role": "context",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "resolved_attributes": {
+        "treatment_state": "sealed"
+      },
+      "status": "provisional",
+      "aliases": [
+        "Sealed Reflective Crack"
+      ]
+    },
+    {
+      "canonical_name": "pothole",
+      "display_name": "Pothole",
+      "description": "Bowl-shaped hole where pavement material has broken away.",
+      "parent_canonical_name": null,
+      "hierarchy_level": 1,
+      "is_leaf": true,
+      "damage_family": "pothole",
+      "damage_subtype": "generic",
+      "role": "damage_target",
+      "semantic_role": "damage",
+      "training_role": "target",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "stable",
+      "aliases": [
+        "pothole",
+        "pit"
+      ]
+    },
+    {
+      "canonical_name": "repair.general",
+      "display_name": "Repair",
+      "description": "Repaired pavement area, such as a patch or repaired crack, when the source does not give the repair type.",
+      "parent_canonical_name": null,
+      "hierarchy_level": 1,
+      "is_leaf": false,
+      "damage_family": "patch_repair",
+      "damage_subtype": "generic",
+      "role": "repair",
+      "semantic_role": "repair",
+      "training_role": "context",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "stable",
+      "aliases": [
+        "Repair",
+        "Patch",
+        "Longitudinal Patch",
+        "Transverse Patch",
+        "patched pothole",
+        "patched alligator crack"
+      ]
+    },
+    {
+      "canonical_name": "patch.applied",
+      "display_name": "Applied Patch",
+      "description": "Patch laid on top of the existing surface, usually raised with visible edges.",
+      "parent_canonical_name": "repair.general",
+      "hierarchy_level": 2,
+      "is_leaf": true,
+      "damage_family": "patch_repair",
+      "damage_subtype": "applied",
+      "role": "repair",
+      "semantic_role": "repair",
+      "training_role": "context",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "stable",
+      "aliases": [
+        "applied_patch",
+        "Applied"
+      ]
+    },
+    {
+      "canonical_name": "patch.inlaid",
+      "display_name": "Inlaid Patch",
+      "description": "Patch set flush into the surface after the damaged material was cut out.",
+      "parent_canonical_name": "repair.general",
+      "hierarchy_level": 2,
+      "is_leaf": true,
+      "damage_family": "patch_repair",
+      "damage_subtype": "inlaid",
+      "role": "repair",
+      "semantic_role": "repair",
+      "training_role": "context",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "stable",
+      "aliases": [
+        "inlaid_patch",
+        "Inlaid"
+      ]
+    },
+    {
+      "canonical_name": "joint.generic",
+      "display_name": "Joint",
+      "description": "Joint between pavement slabs or sections, with no stated condition.",
+      "parent_canonical_name": null,
+      "hierarchy_level": 1,
+      "is_leaf": false,
+      "damage_family": "pavement_joint",
+      "damage_subtype": "generic",
+      "role": "context",
+      "semantic_role": "road_feature",
+      "training_role": "context",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "provisional",
+      "aliases": [
+        "joint",
+        "Generic"
+      ]
+    },
+    {
+      "canonical_name": "joint.open",
+      "display_name": "Open Joint",
+      "description": "Joint whose sealant or filler is missing or deteriorated, leaving an open gap that lets water in. A joint distress, unlike an intact joint.",
+      "parent_canonical_name": "joint.generic",
+      "hierarchy_level": 2,
+      "is_leaf": true,
+      "damage_family": "joint_distress",
+      "damage_subtype": "open_joint",
+      "role": "damage_target",
+      "semantic_role": "damage",
+      "training_role": "target",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "provisional",
+      "aliases": [
+        "open_joint",
+        "Open"
+      ]
+    },
+    {
+      "canonical_name": "joint.expansion",
+      "display_name": "Expansion Joint",
+      "description": "Expansion joint that lets slabs or a bridge deck move.",
+      "parent_canonical_name": "joint.generic",
+      "hierarchy_level": 2,
+      "is_leaf": true,
+      "damage_family": "pavement_joint",
+      "damage_subtype": "expansion_joint",
+      "role": "context",
+      "semantic_role": "road_feature",
+      "training_role": "context",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "provisional",
+      "aliases": [
+        "expansion_joint",
+        "Expansion"
+      ]
+    },
+    {
+      "canonical_name": "surface.scratch",
+      "display_name": "Scratch",
+      "description": "Shallow linear surface marks, for example from dragged objects, without structural cracking.",
+      "parent_canonical_name": null,
+      "hierarchy_level": 1,
+      "is_leaf": true,
+      "damage_family": "surface_feature",
+      "damage_subtype": "scratch",
+      "role": "context",
+      "semantic_role": "road_feature",
+      "training_role": "context",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "provisional",
+      "aliases": [
+        "scratch"
+      ]
+    },
+    {
+      "canonical_name": "surface.drill_hole",
+      "display_name": "Drill Hole",
+      "description": "Core-sample hole drilled into the pavement for testing. Man-made, so not counted as pothole damage.",
+      "parent_canonical_name": null,
+      "hierarchy_level": 1,
+      "is_leaf": true,
+      "damage_family": "surface_feature",
+      "damage_subtype": "drill_hole",
+      "role": "context",
+      "semantic_role": "road_feature",
+      "training_role": "context",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "provisional",
+      "aliases": [
+        "drill_hole",
+        "core hole"
+      ]
+    },
+    {
+      "canonical_name": "surface.rutting",
+      "display_name": "Rutting",
+      "description": "Longitudinal depression in the wheel paths from permanent deformation of the pavement layers.",
+      "parent_canonical_name": null,
+      "hierarchy_level": 1,
+      "is_leaf": true,
+      "damage_family": "surface_distress",
+      "damage_subtype": "rutting",
+      "role": "damage_target",
+      "semantic_role": "damage",
+      "training_role": "target",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "provisional",
+      "aliases": [
+        "rutting"
+      ]
+    },
+    {
+      "canonical_name": "surface.raveling",
+      "display_name": "Raveling",
+      "description": "Surface wearing away as aggregate particles dislodge, leaving a rough, pitted texture.",
+      "parent_canonical_name": null,
+      "hierarchy_level": 1,
+      "is_leaf": true,
+      "damage_family": "surface_distress",
+      "damage_subtype": "raveling",
+      "role": "damage_target",
+      "semantic_role": "damage",
+      "training_role": "target",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "provisional",
+      "aliases": [
+        "raveling",
+        "ravelling"
+      ]
+    },
+    {
+      "canonical_name": "surface.bleeding",
+      "display_name": "Bleeding",
+      "description": "Excess asphalt binder rising to the surface, leaving a shiny, sticky film.",
+      "parent_canonical_name": null,
+      "hierarchy_level": 1,
+      "is_leaf": true,
+      "damage_family": "surface_distress",
+      "damage_subtype": "bleeding",
+      "role": "damage_target",
+      "semantic_role": "damage",
+      "training_role": "target",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "provisional",
+      "aliases": [
+        "bleeding",
+        "flushing"
+      ]
+    },
+    {
+      "canonical_name": "context.road_marking",
+      "display_name": "Road Marking",
+      "description": "Painted road markings such as lane lines, crosswalks and arrows.",
+      "parent_canonical_name": null,
+      "hierarchy_level": 1,
+      "is_leaf": false,
+      "damage_family": "context_non_damage",
+      "damage_subtype": "road_marking",
+      "role": "context",
+      "semantic_role": "road_feature",
+      "training_role": "context",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "stable",
+      "aliases": [
+        "road_marking"
+      ]
+    },
+    {
+      "canonical_name": "context.road_marking.worn",
+      "display_name": "Worn Road Marking",
+      "description": "Road marking that is faded or worn away, such as crosswalk or lane-line blur.",
+      "parent_canonical_name": "context.road_marking",
+      "hierarchy_level": 2,
+      "is_leaf": true,
+      "damage_family": "context_non_damage",
+      "damage_subtype": "worn_road_marking",
+      "role": "context",
+      "semantic_role": "road_feature",
+      "training_role": "context",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "stable",
+      "aliases": [
+        "worn road marking",
+        "faded road marking",
+        "Crosswalk Blur",
+        "White Line Blur",
+        "Pedestrian Crossing Blur",
+        "Lane Line Blur"
+      ]
+    },
+    {
+      "canonical_name": "context.road_verge",
+      "display_name": "Road Verge",
+      "description": "Area beside the carriageway, such as a shoulder or grass verge.",
+      "parent_canonical_name": null,
+      "hierarchy_level": 1,
+      "is_leaf": true,
+      "damage_family": "context_non_damage",
+      "damage_subtype": "road_verge",
+      "role": "context",
+      "semantic_role": "non_road_context",
+      "training_role": "context",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "stable",
+      "aliases": [
+        "road_verge"
+      ]
+    },
+    {
+      "canonical_name": "context.curb",
+      "display_name": "Curb",
+      "description": "Curb (kerb) along the road edge.",
+      "parent_canonical_name": null,
+      "hierarchy_level": 1,
+      "is_leaf": true,
+      "damage_family": "context_non_damage",
+      "damage_subtype": "curb",
+      "role": "context",
+      "semantic_role": "road_feature",
+      "training_role": "context",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "stable",
+      "aliases": [
+        "curb"
+      ]
+    },
+    {
+      "canonical_name": "context.cobblestone",
+      "display_name": "Cobblestone",
+      "description": "Cobblestone or paver surface, distinct from asphalt or concrete pavement.",
+      "parent_canonical_name": null,
+      "hierarchy_level": 1,
+      "is_leaf": true,
+      "damage_family": "context_non_damage",
+      "damage_subtype": "cobblestone",
+      "role": "context",
+      "semantic_role": "road_feature",
+      "training_role": "context",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "stable",
+      "aliases": [
+        "cobblestone"
+      ]
+    },
+    {
+      "canonical_name": "context.vegetation",
+      "display_name": "Vegetation",
+      "description": "Plants, grass or weeds, including growth through the pavement.",
+      "parent_canonical_name": null,
+      "hierarchy_level": 1,
+      "is_leaf": true,
+      "damage_family": "context_non_damage",
+      "damage_subtype": "vegetation",
+      "role": "context",
+      "semantic_role": "non_road_context",
+      "training_role": "context",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "stable",
+      "aliases": [
+        "vegetation"
+      ]
+    },
+    {
+      "canonical_name": "context.object_fixed",
+      "display_name": "Fixed Object",
+      "description": "Static objects such as poles, posts or bollards.",
+      "parent_canonical_name": null,
+      "hierarchy_level": 1,
+      "is_leaf": true,
+      "damage_family": "context_non_damage",
+      "damage_subtype": "object_fixed",
+      "role": "context",
+      "semantic_role": "non_road_context",
+      "training_role": "context",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "dataset_specific",
+      "aliases": [
+        "object_fixed"
+      ]
+    },
+    {
+      "canonical_name": "context.object_mobile",
+      "display_name": "Mobile Object",
+      "description": "Movable objects such as vehicles, people or bicycles.",
+      "parent_canonical_name": null,
+      "hierarchy_level": 1,
+      "is_leaf": true,
+      "damage_family": "context_non_damage",
+      "damage_subtype": "object_mobile",
+      "role": "context",
+      "semantic_role": "non_road_context",
+      "training_role": "context",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "dataset_specific",
+      "aliases": [
+        "object_mobile"
+      ]
+    },
+    {
+      "canonical_name": "context.debris",
+      "display_name": "Debris",
+      "description": "Litter, waste or loose material lying on the road.",
+      "parent_canonical_name": null,
+      "hierarchy_level": 1,
+      "is_leaf": true,
+      "damage_family": "context_non_damage",
+      "damage_subtype": "debris",
+      "role": "context",
+      "semantic_role": "non_road_context",
+      "training_role": "context",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "provisional",
+      "aliases": [
+        "debris",
+        "litter",
+        "street waste"
+      ]
+    },
+    {
+      "canonical_name": "context.surface_water",
+      "display_name": "Puddle",
+      "description": "Standing water or puddles on the road surface.",
+      "parent_canonical_name": null,
+      "hierarchy_level": 1,
+      "is_leaf": true,
+      "damage_family": "context_non_damage",
+      "damage_subtype": "surface_water",
+      "role": "context",
+      "semantic_role": "non_road_context",
+      "training_role": "context",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "stable",
+      "aliases": [
+        "puddle"
+      ]
+    },
+    {
+      "canonical_name": "context.surface_water_drain",
+      "display_name": "Surface Water Drain",
+      "description": "Drainage inlet, gully or grate.",
+      "parent_canonical_name": null,
+      "hierarchy_level": 1,
+      "is_leaf": true,
+      "damage_family": "context_non_damage",
+      "damage_subtype": "surface_water_drain",
+      "role": "context",
+      "semantic_role": "road_feature",
+      "training_role": "context",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "dataset_specific",
+      "aliases": [
+        "surface_water_drain"
+      ]
+    },
+    {
+      "canonical_name": "context.street_inventory",
+      "display_name": "Street Inventory",
+      "description": "Street furniture and installations, when the source does not separate their types.",
+      "parent_canonical_name": null,
+      "hierarchy_level": 1,
+      "is_leaf": true,
+      "damage_family": "context_non_damage",
+      "damage_subtype": "street_inventory",
+      "role": "context",
+      "semantic_role": "non_road_context",
+      "training_role": "context",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "dataset_specific",
+      "aliases": [
+        "street_inventory"
+      ]
+    },
+    {
+      "canonical_name": "context.speed_bump",
+      "display_name": "Speed Bump",
+      "description": "Raised traffic-calming hump across the road.",
+      "parent_canonical_name": null,
+      "hierarchy_level": 1,
+      "is_leaf": true,
+      "damage_family": "context_non_damage",
+      "damage_subtype": "speed_bump",
+      "role": "context",
+      "semantic_role": "road_feature",
+      "training_role": "context",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "stable",
+      "aliases": [
+        "speed bump"
+      ]
+    },
+    {
+      "canonical_name": "context.manhole",
+      "display_name": "Manhole",
+      "description": "Manhole or utility access cover set in the road surface.",
+      "parent_canonical_name": null,
+      "hierarchy_level": 1,
+      "is_leaf": true,
+      "damage_family": "context_non_damage",
+      "damage_subtype": "manhole",
+      "role": "context",
+      "semantic_role": "road_feature",
+      "training_role": "context",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "stable",
+      "aliases": [
+        "manhole",
+        "manhole cover"
+      ]
+    },
+    {
+      "canonical_name": "context.induction_loop",
+      "display_name": "Induction Loop",
+      "description": "Vehicle-detection sensor loop cut into the road surface and sealed.",
+      "parent_canonical_name": null,
+      "hierarchy_level": 1,
+      "is_leaf": true,
+      "damage_family": "context_non_damage",
+      "damage_subtype": "induction_loop",
+      "role": "context",
+      "semantic_role": "road_feature",
+      "training_role": "context",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "provisional",
+      "aliases": [
+        "induction_loop"
+      ]
+    },
+    {
+      "canonical_name": "class.negative",
+      "display_name": "Negative",
+      "description": "Image-level class for images with no target damage.",
+      "parent_canonical_name": null,
+      "hierarchy_level": 1,
+      "is_leaf": true,
+      "damage_family": null,
+      "damage_subtype": "negative",
+      "role": "negative",
+      "semantic_role": "absence",
+      "training_role": "negative",
+      "valid_tasks": [
+        "classification"
+      ],
+      "supports_instance_geometry": [
+        "image_level"
+      ],
+      "task_notes": "Used as absence-of-target class rather than a physical road entity.",
+      "status": "stable",
+      "aliases": [
+        "non-cracked",
+        "negative",
+        "normal",
+        "intact",
+        "healthy",
+        "intact_road"
+      ]
+    },
+    {
+      "canonical_name": "background",
+      "display_name": "Background",
+      "description": "Segmentation pixels with no annotated damage or object.",
+      "parent_canonical_name": null,
+      "hierarchy_level": 1,
+      "is_leaf": true,
+      "damage_family": null,
+      "damage_subtype": "background",
+      "role": "background",
+      "semantic_role": "none",
+      "training_role": "background",
+      "valid_tasks": [
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "mask"
+      ],
+      "status": "stable",
+      "aliases": [
+        "background",
+        "bg"
+      ]
+    },
+    {
+      "canonical_name": "class.ignore",
+      "display_name": "Ignore",
+      "description": "Regions excluded from training and evaluation, such as void or unannotated areas.",
+      "parent_canonical_name": null,
+      "hierarchy_level": 1,
+      "is_leaf": true,
+      "damage_family": null,
+      "damage_subtype": "ignore",
+      "role": "ignore",
+      "semantic_role": "none",
+      "training_role": "ignore",
+      "valid_tasks": [
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "bbox",
+        "mask"
+      ],
+      "status": "stable",
+      "aliases": [
+        "ignore",
+        "void",
+        "dont care",
+        "do not care"
+      ]
+    },
+    {
+      "canonical_name": "class.unlabeled",
+      "display_name": "Unlabeled",
+      "description": "Annotated region whose class the source does not specify.",
+      "parent_canonical_name": null,
+      "hierarchy_level": 1,
+      "is_leaf": true,
+      "damage_family": null,
+      "damage_subtype": "unlabeled",
+      "role": "ignore",
+      "semantic_role": "unknown",
+      "training_role": "ignore",
+      "valid_tasks": [
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "bbox",
+        "mask"
+      ],
+      "status": "provisional",
+      "aliases": [
+        "unlabeled",
+        "unlabelled",
+        "missing annotation",
+        "not labeled"
+      ]
+    },
+    {
+      "canonical_name": "class.unknown",
+      "display_name": "Unknown",
+      "description": "Source label that could not be mapped to a canonical class.",
+      "parent_canonical_name": null,
+      "hierarchy_level": 1,
+      "is_leaf": true,
+      "damage_family": null,
+      "damage_subtype": "unknown",
+      "role": "unknown",
+      "semantic_role": "unknown",
+      "training_role": "ignore",
+      "valid_tasks": [
+        "classification",
+        "object_detection",
+        "segmentation"
+      ],
+      "supports_instance_geometry": [
+        "image_level",
+        "bbox",
+        "mask"
+      ],
+      "status": "provisional",
+      "aliases": [
+        "unknown",
+        "other",
+        "miscellaneous"
+      ]
+    }
+  ],
+  "mapping_overrides": [
+    {
+      "source_label": "Other",
+      "canonical_name": "class.unknown",
+      "mapping_type": "lossy",
+      "mapping_confidence": "medium",
+      "source_dataset_id": "pavedistress-classification",
+      "mapping_note": "PaveDistress 'Other' mixes manhole covers, road studs, joints, guardrail posts, water stains and uncertain images."
+    },
+    {
+      "source_label": "Map crack",
+      "canonical_name": "crack.alligator",
+      "mapping_type": "inferred",
+      "mapping_confidence": "high",
+      "source_dataset_id": "pavedistress-classification",
+      "mapping_note": "Map cracking (Chinese 龟裂) is the interconnected-polygon cracking pattern that LRDDB calls alligator cracking."
+    },
+    {
+      "source_label": "Background",
+      "canonical_name": "class.negative",
+      "mapping_type": "inferred",
+      "mapping_confidence": "high",
+      "source_dataset_id": "pavedistress-classification",
+      "mapping_note": "PaveDistress Background images show road surface with none of its distress classes."
+    }
+  ],
+  "dataset_codebooks": {
+    "rdd2022-object-detection": {
+      "mapping_source": "RDD2022 official class definitions",
+      "mapping_review_status": "reviewed",
+      "mappings": {
+        "D00": {
+          "canonical_name": "crack.longitudinal",
+          "description": "Longitudinal Crack",
+          "mapping_review_status": "reviewed",
+          "mapping_confidence": "high"
+        },
+        "D01": {
+          "canonical_name": "crack.longitudinal",
+          "description": "Longitudinal construction joint crack",
+          "mapping_review_status": "reviewed",
+          "mapping_confidence": "high",
+          "mapping_type": "lossy",
+          "mapping_note": "Merged into crack.longitudinal with D00; the construction-joint distinction is not kept."
+        },
+        "D10": {
+          "canonical_name": "crack.transverse",
+          "description": "Transverse Crack",
+          "mapping_review_status": "reviewed",
+          "mapping_confidence": "high"
+        },
+        "D11": {
+          "canonical_name": "crack.transverse",
+          "description": "Transverse construction joint crack",
+          "mapping_review_status": "reviewed",
+          "mapping_confidence": "high",
+          "mapping_type": "lossy",
+          "mapping_note": "Merged into crack.transverse with D10; the construction-joint distinction is not kept."
+        },
+        "D20": {
+          "canonical_name": "crack.alligator",
+          "description": "Alligator Crack",
+          "mapping_review_status": "reviewed",
+          "mapping_confidence": "high"
+        },
+        "D40": {
+          "canonical_name": "pothole",
+          "description": "Pothole",
+          "mapping_review_status": "reviewed",
+          "mapping_confidence": "high",
+          "mapping_note": "Pothole in RDD2022; the original Japanese RDD definition of D40 also covered rutting, bumps and separation."
+        },
+        "D43": {
+          "canonical_name": "context.road_marking.worn",
+          "description": "Crosswalk blur",
+          "mapping_review_status": "reviewed",
+          "mapping_confidence": "high"
+        },
+        "D44": {
+          "canonical_name": "context.road_marking.worn",
+          "description": "White line blur",
+          "mapping_review_status": "reviewed",
+          "mapping_confidence": "high"
+        },
+        "D50": {
+          "canonical_name": "context.manhole",
+          "description": "Manhole Cover",
+          "mapping_review_status": "reviewed",
+          "mapping_confidence": "high"
+        }
+      }
+    },
+    "n-rdd2024-object-detection": {
+      "mapping_source": "N-RDD2024 official class definitions",
+      "mapping_review_status": "reviewed",
+      "mappings": {
+        "D00": {
+          "canonical_name": "crack.longitudinal",
+          "description": "Longitudinal cracks",
+          "mapping_review_status": "reviewed",
+          "mapping_confidence": "high"
+        },
+        "D10": {
+          "canonical_name": "crack.transverse",
+          "description": "Transverse cracks",
+          "mapping_review_status": "reviewed",
+          "mapping_confidence": "high"
+        },
+        "D20": {
+          "canonical_name": "crack.alligator",
+          "description": "Alligator cracks",
+          "mapping_review_status": "reviewed",
+          "mapping_confidence": "high"
+        },
+        "D30": {
+          "canonical_name": "crack.sealed",
+          "description": "Repaired (sealed) cracks; crack type not given",
+          "mapping_review_status": "reviewed",
+          "mapping_confidence": "high"
+        },
+        "D40": {
+          "canonical_name": "pothole",
+          "description": "Potholes",
+          "mapping_review_status": "reviewed",
+          "mapping_confidence": "high"
+        },
+        "D50": {
+          "canonical_name": "context.road_marking.worn",
+          "description": "Pedestrian crossing blurs",
+          "mapping_review_status": "reviewed",
+          "mapping_confidence": "high"
+        },
+        "D60": {
+          "canonical_name": "context.road_marking.worn",
+          "description": "Lane line blurs",
+          "mapping_review_status": "reviewed",
+          "mapping_confidence": "high"
+        },
+        "D70": {
+          "canonical_name": "context.manhole",
+          "description": "Manhole covers",
+          "mapping_review_status": "reviewed",
+          "mapping_confidence": "high"
+        },
+        "D80": {
+          "canonical_name": "repair.general",
+          "description": "Patchy road sections (patch type not given)",
+          "mapping_review_status": "reviewed",
+          "mapping_confidence": "high"
+        },
+        "D90": {
+          "canonical_name": "surface.rutting",
+          "description": "Rutting",
+          "mapping_review_status": "reviewed",
+          "mapping_confidence": "high"
+        }
+      }
+    }
+  }
+}

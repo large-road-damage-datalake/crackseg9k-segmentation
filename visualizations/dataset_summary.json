@@ -1,0 +1,42 @@
+{
+  "total_images": 9159,
+  "total_annotations": 29024,
+  "total_classes": 1,
+  "annotated_images": 7725,
+  "annotation_coverage": 0.843432689158205,
+  "image_resolution_histogram": {
+    "400x400": 9159
+  },
+  "resolution_details": [
+    {
+      "resolution": "400x400",
+      "count": 9159
+    }
+  ],
+  "splits_breakdown": {
+    "training": {
+      "images": 7332,
+      "annotations": 23323,
+      "annotated_images": 6186,
+      "annotation_coverage": 0.8436988543371522,
+      "classes": {
+        "crack": 23323
+      },
+      "image_resolution_histogram": {
+        "400x400": 7332
+      }
+    },
+    "testing": {
+      "images": 1827,
+      "annotations": 5701,
+      "annotated_images": 1539,
+      "annotation_coverage": 0.8423645320197044,
+      "classes": {
+        "crack": 5701
+      },
+      "image_resolution_histogram": {
+        "400x400": 1827
+      }
+    }
+  }
+}

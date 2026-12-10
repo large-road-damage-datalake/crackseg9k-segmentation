@@ -1,0 +1,143 @@
+# Dataset Configuration File
+# Copy this to a new config file under datasets-workspace/configs/.
+
+# Basic information
+dataset_id: "unique-dataset-id"
+dataset_name: "Your Dataset Name"
+description: "Short package description"
+year: 2026
+
+# Task type: object_detection | segmentation | classification
+task_type: "segmentation"
+
+# Optional when task_type=segmentation:
+# semantic_segmentation | instance_segmentation | panoptic_segmentation
+segmentation_type: "semantic_segmentation"
+
+# Format:
+# - coco
+# - yolo
+# - voc
+# - image_folder
+# - png_masks
+format: "png_masks"
+
+# IMPORTANT: define either 'splits' or 'data' (not both).
+
+# Option A: Multi-split
+# splits:
+#   train:
+#     annotations: "annotations/train.json"
+#     images_root: "images/train"
+#   val:
+#     annotations: "annotations/val.json"
+#     images_root: "images/val"
+#   test:
+#     annotations: "annotations/test.json"
+#     images_root: "images/test"
+
+# Option B: Single split (recommended for most package onboarding)
+data:
+  images_root: "D:/path/to/images"
+  masks_root: "D:/path/to/masks"
+
+  # For png_masks, list mask filename suffixes checked in order.
+  # Example: image abc.jpg can match abc_MASK.png with suffix _MASK,
+  # or abc.png with empty suffix.
+  mask_suffixes: [""]
+
+  # Set to true when the dataset is defined by its masks, so images without
+  # one are left out of all counts. Leave false to report them as unannotated.
+  skip_images_without_mask: false
+
+  # For semantic segmentation, define integer-to-class mapping.
+  # Background is usually omitted from class_map and optionally excluded.
+  class_map:
+    "1": "crack"
+    "2": "pothole"
+
+  # Optional labels to exclude from foreground stats/components.
+  # Supports either raw ids ("0") or mapped names ("background").
+  class_exclude: ["0"]
+
+  # Optional for segmentation with very large masks.
+  # false = class-presence counting only (faster), true = connected components.
+  connected_components: false
+
+  # Optional for format=image_folder: top-level folders holding one sub-folder per
+  # finer class. Each sub-folder becomes its own class, named after the sub-folder.
+  # split_subfolders: ["Crack"]
+
+# Optional helpers for classification country stats.
+# If omitted, heuristics based on class names are used.
+# positive_classes: ["crack", "pothole"]
+
+# Optional taxonomy override map for code-like labels (for example RDD classes D00, D10, D40).
+# If not provided, enrichment will try taxonomy registry aliases first.
+# For code labels, description-based inference is attempted before falling back to code_legacy.
+# Mapped values populate class_taxonomy; annotation_schema classes keep canonical_name as reference only.
+# label_codebook:
+#   D00:
+#     canonical_name: "crack.longitudinal"
+#     damage_family: "crack"
+#     role: "damage_target"
+#   D40:
+#     canonical_name: "pothole"
+#     damage_family: "pothole"
+#     role: "damage_target"
+
+# How the original download encodes classes. Written to METADATA.json as
+# annotation_schema[].label_encoding, with source_values on each class, so users can
+# decode the files they download (describe the upstream release, not a local copy).
+# The kind follows from `format`; set `kind: mask_file_per_class` when the source has
+# one binary mask file per class. `values` maps source value -> class name:
+#   - pixel values or class indices for masks, YOLO and COCO (default: data.class_map
+#     without class_exclude);
+#   - exact label strings for VOC, folder paths for image folders, and mask file
+#     suffixes for mask_file_per_class (default: class_map keys, else the class name).
+# For mask datasets, list every pixel value that is not a class (background, void)
+# under non_class_values.
+# label_encoding:
+#   read_as: grayscale_8bit
+#   values: {"255": "crack"}          # only when the values differ from the default
+#   other_values: "crack"             # masks only: the class any unlisted value belongs to
+#   non_class_values:
+#     - {value: 0, name: background, canonical_name: background}
+#   note: "Masks are 1-bit PNGs; read as 8-bit grayscale, crack pixels are 255."
+
+# Geographic and temporal metadata
+countries:
+  - name: "Country Name"
+    image_count: 0
+
+# Optional region drilldown used to generate stats/region_views.json.
+# Region names are matched against split names/images roots.
+# regions:
+#   - name: "Region A"
+#   - name: "Region B"
+temporal_scope: "Not specified"
+
+# Authors
+authors:
+  - name: "Author Name"
+    affiliation: "Organization"
+    role: "Dataset Creator"
+
+# License string shown in METADATA.json
+license: "Specify license"
+
+# Public links
+links:
+  github: "https://github.com/large-road-damage-datalake/unique-dataset-id"
+  download: "https://example.com/dataset-download"
+
+# Citation metadata used to seed METADATA.json
+citations:
+  bibtex: |
+    @dataset{unique_dataset_id,
+      title={Your Dataset Name},
+      author={Author Name},
+      year={2026},
+      publisher={Publisher},
+      url={https://github.com/large-road-damage-datalake/unique-dataset-id}
+    }

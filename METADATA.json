@@ -228,6 +228,46 @@
       }
     }
   },
+  "image_overlap": {
+    "n_unique_images": 5279,
+    "rule": "Copies, resized copies and crops of an image in another LRDDB package count once, in the package that holds the original.",
+    "audit_date": "2026-12-10",
+    "counted_elsewhere": [
+      {
+        "dataset": "crack500-segmentation",
+        "n_images": 3126,
+        "relation": "crops",
+        "detail": "Tiles cut from 442 Crack500 photos (a 4 x 4 grid per photo)."
+      },
+      {
+        "dataset": "gaps384-segmentation",
+        "n_images": 383,
+        "relation": "crops",
+        "detail": "Tiles cut from GAPS384 images, which are themselves copies of GAPSv2 images."
+      },
+      {
+        "dataset": "cracktree260-segmentation",
+        "n_images": 175,
+        "relation": "resized_copies",
+        "detail": "Whole CrackTree260 images, resized."
+      },
+      {
+        "dataset": "cfd-segmentation",
+        "n_images": 118,
+        "relation": "resized_copies",
+        "detail": "Whole CFD images, resized."
+      }
+    ],
+    "duplicate_files": 78,
+    "reused_by": [
+      {
+        "dataset": "udtiri-crack-segmentation",
+        "n_images": 577,
+        "relation": "crops",
+        "detail": "Crops of DeepCrack photos that CrackSeg9k holds whole."
+      }
+    ]
+  },
   "geographic_coverage": {
     "countries": [
       {

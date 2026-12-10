@@ -2,7 +2,7 @@
   "samples": [
     {
       "file": "sample_01_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\Ceramic_004.png",
+      "source": "Ceramic_004.png",
       "classes": [
         "crack"
       ],
@@ -27,7 +27,7 @@
     },
     {
       "file": "sample_02_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\Ceramic_100.png",
+      "source": "Ceramic_100.png",
       "classes": [
         "crack"
       ],
@@ -52,7 +52,7 @@
     },
     {
       "file": "sample_03_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\Ceramic_052.png",
+      "source": "Ceramic_052.png",
       "classes": [
         "crack"
       ],
@@ -77,7 +77,7 @@
     },
     {
       "file": "sample_04_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\Ceramic_076.png",
+      "source": "Ceramic_076.png",
       "classes": [
         "crack"
       ],
@@ -102,7 +102,7 @@
     },
     {
       "file": "sample_05_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\Ceramic_028.png",
+      "source": "Ceramic_028.png",
       "classes": [
         "crack"
       ],
@@ -127,7 +127,7 @@
     },
     {
       "file": "sample_06_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\Ceramic_016.png",
+      "source": "Ceramic_016.png",
       "classes": [
         "crack"
       ],
@@ -152,7 +152,7 @@
     },
     {
       "file": "sample_07_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\Ceramic_088.png",
+      "source": "Ceramic_088.png",
       "classes": [
         "crack"
       ],
@@ -177,7 +177,7 @@
     },
     {
       "file": "sample_08_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\Ceramic_040.png",
+      "source": "Ceramic_040.png",
       "classes": [
         "crack"
       ],
@@ -202,7 +202,7 @@
     },
     {
       "file": "sample_09_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\Ceramic_064.png",
+      "source": "Ceramic_064.png",
       "classes": [
         "crack"
       ],
@@ -227,7 +227,7 @@
     },
     {
       "file": "sample_10_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\Ceramic_070.png",
+      "source": "Ceramic_070.png",
       "classes": [
         "crack"
       ],

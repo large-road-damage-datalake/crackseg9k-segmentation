@@ -2,7 +2,7 @@
   "samples": [
     {
       "file": "sample_01_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\Rissbilder_for_Florian_9S6A2785_0_0_3840_5760.png",
+      "source": "Rissbilder_for_Florian_9S6A2785_0_0_3840_5760.png",
       "classes": [
         "crack"
       ],
@@ -27,7 +27,7 @@
     },
     {
       "file": "sample_02_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/test/images\\GAPS384_train_0682_541_1.png",
+      "source": "GAPS384_train_0682_541_1.png",
       "classes": [
         "crack"
       ],
@@ -52,7 +52,7 @@
     },
     {
       "file": "sample_03_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/test/images\\Rissbilder_for_Florian_9S6A2783_510_849_2889_2880.png",
+      "source": "Rissbilder_for_Florian_9S6A2783_510_849_2889_2880.png",
       "classes": [
         "crack"
       ],
@@ -77,7 +77,7 @@
     },
     {
       "file": "sample_04_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\Rissbilder_for_Florian_9S6A2896_51_215_3690_4321.png",
+      "source": "Rissbilder_for_Florian_9S6A2896_51_215_3690_4321.png",
       "classes": [
         "crack"
       ],
@@ -102,7 +102,7 @@
     },
     {
       "file": "sample_05_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\Volker_DSC01633_32_201_1139_1440.png",
+      "source": "Volker_DSC01633_32_201_1139_1440.png",
       "classes": [
         "crack"
       ],
@@ -127,7 +127,7 @@
     },
     {
       "file": "sample_06_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\Rissbilder_for_Florian_9S6A2782_207_669_3338_3601.png",
+      "source": "Rissbilder_for_Florian_9S6A2782_207_669_3338_3601.png",
       "classes": [
         "crack"
       ],
@@ -152,7 +152,7 @@
     },
     {
       "file": "sample_07_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\Rissbilder_for_Florian_9S6A3102_88_595_2539_2159.png",
+      "source": "Rissbilder_for_Florian_9S6A3102_88_595_2539_2159.png",
       "classes": [
         "crack"
       ],
@@ -177,7 +177,7 @@
     },
     {
       "file": "sample_08_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\GAPS384_train_0685_541_641.png",
+      "source": "GAPS384_train_0685_541_641.png",
       "classes": [
         "crack"
       ],
@@ -202,7 +202,7 @@
     },
     {
       "file": "sample_09_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\Rissbilder_for_Florian_9S6A2826_7_703_3635_4843.png",
+      "source": "Rissbilder_for_Florian_9S6A2826_7_703_3635_4843.png",
       "classes": [
         "crack"
       ],
@@ -227,7 +227,7 @@
     },
     {
       "file": "sample_10_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\Volker_DSC01684_657_505_1081_1040.png",
+      "source": "Volker_DSC01684_657_505_1081_1040.png",
       "classes": [
         "crack"
       ],

@@ -2,7 +2,7 @@
   "samples": [
     {
       "file": "sample_01_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/test/images\\DeepCrack_11125-3.png",
+      "source": "DeepCrack_11125-3.png",
       "classes": [
         "crack"
       ],
@@ -27,7 +27,7 @@
     },
     {
       "file": "sample_02_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\DeepCrack_11300.png",
+      "source": "DeepCrack_11300.png",
       "classes": [
         "crack"
       ],
@@ -52,7 +52,7 @@
     },
     {
       "file": "sample_03_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\cracktree200_6192.png",
+      "source": "cracktree200_6192.png",
       "classes": [
         "crack"
       ],
@@ -77,7 +77,7 @@
     },
     {
       "file": "sample_04_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/test/images\\cracktree200_6779.png",
+      "source": "cracktree200_6779.png",
       "classes": [
         "crack"
       ],
@@ -102,7 +102,7 @@
     },
     {
       "file": "sample_05_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\cracktree200_6581.png",
+      "source": "cracktree200_6581.png",
       "classes": [
         "crack"
       ],
@@ -127,7 +127,7 @@
     },
     {
       "file": "sample_06_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\DeepCrack_11111.png",
+      "source": "DeepCrack_11111.png",
       "classes": [
         "crack"
       ],
@@ -152,7 +152,7 @@
     },
     {
       "file": "sample_07_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\cracktree200_6358.png",
+      "source": "cracktree200_6358.png",
       "classes": [
         "crack"
       ],
@@ -177,7 +177,7 @@
     },
     {
       "file": "sample_08_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\DeepCrack_IMG136.png",
+      "source": "DeepCrack_IMG136.png",
       "classes": [
         "crack"
       ],
@@ -202,7 +202,7 @@
     },
     {
       "file": "sample_09_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/test/images\\cracktree200_6682.png",
+      "source": "cracktree200_6682.png",
       "classes": [
         "crack"
       ],
@@ -227,7 +227,7 @@
     },
     {
       "file": "sample_10_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/CrackSeg9k/prepared/train/images\\DeepCrack_11203.png",
+      "source": "DeepCrack_11203.png",
       "classes": [
         "crack"
       ],
